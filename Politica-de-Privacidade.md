@@ -4,7 +4,7 @@ Esta página é usada para informar os usuários do aplicativo sobre nossas pol�
 Se você optar por usar nosso Serviço, concorda em coletar e usar informações em relação a esta política. As informações pessoais que coletamos são usadas para fornecer e melhorar o serviço. Não usaremos ou compartilharemos suas informações com ninguém, exceto conforme descrito nesta Política de Privacidade.
 
 ### Coleta e uso de informações
-Para uma melhor experiência ao usar nosso Serviço, podemos solicitar que você nos forneça certas informações de identificação pessoal, incluindo, entre outras, o seu nome, número de telefone e endereço postal. As informações que coletamos serão usadas para entrar em contato ou identificar você.
+Para uma melhor experiência ao usar nosso Serviço, podemos solicitar que você nos forneça certas informações de identificação pessoal, incluindo, entre outras, o seu nome, seu e-mail e número de telefone. As informações que coletamos serão usadas para identificar você frente a serviços de terceiros.
 O aplicativo usa serviços de terceiros que podem coletar informações usadas para identificá-lo.
 
 Política de privacidade de provedores de serviços de terceiros usados pelo aplicativo:
@@ -28,7 +28,7 @@ Valorizamos sua confiança em nos fornecer suas informações pessoais, portanto
 Nosso serviço pode conter links para outros sites. Se você clicar em um link de terceiros, será direcionado para esse site. Observe que esses sites externos não são operados por nós. Portanto, recomendamos que você reveja a Política de Privacidade desses sites. Não temos controle e não assumimos nenhuma responsabilidade pelo conteúdo, políticas de privacidade ou práticas de sites ou serviços de terceiros.
 
 ### Privacidade das crianças
-Não coletamos intencionalmente informações pessoais identificáveis de crianças menores de 13 anos. No caso de descobrirmos que uma criança menor de 13 anos nos forneceu informações pessoais, as excluiremos imediatamente de nossos servidores. Se você é pai ou mãe ou responsável e sabe que seu filho nos forneceu informações pessoais, entre em contato conosco para que possamos realizar as ações necessárias.
+Este aplicativo não coleta informações pessoais, se por acaso, alguma criança vier a identificar-se com sua conta através dos serviços terceiros, favor avaliar como proceder de acordo com as políticas de privacidade ou práticas de sites ou serviços de terceiros.
 
 ### Alterações a esta Política de Privacidade
 Podemos atualizar nossa Política de Privacidade periodicamente. Portanto, recomendamos que você reveja esta página periodicamente para quaisquer alterações. Notificaremos você sobre quaisquer alterações, publicando a nova Política de Privacidade nesta página. Essas alterações entram em vigor imediatamente após serem publicadas nesta página.
